@@ -1,0 +1,2 @@
+deepset/minilm-uncased-squad2@934656cdda79824eabf503ed56e15c01ddbdbe3f
+model.safetensors sha256=240478c7251d5e55be35feb47177054b960259b9328af662ea3cee87ce9755a6

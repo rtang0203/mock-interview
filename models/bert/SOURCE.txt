@@ -1,0 +1,2 @@
+deepset/bert-base-uncased-squad2@de4f1b1d909d2017cb1496327a0668aedbd848e3
+model.safetensors sha256=e5c51ef6e3fd67dbe1b18e309a43a34c939ee9f3fa104a785ba859fb50f1f451

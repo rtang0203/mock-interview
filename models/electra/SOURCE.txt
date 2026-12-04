@@ -1,0 +1,2 @@
+deepset/electra-base-squad2@3a28cce3f99d27d7815d94e1f49325e97d03fc56
+model.safetensors sha256=346d3fdbb702c4199cfc9f0060ff71ebd3f6ac29c8b1ace2e30ebc12a4ad00c1
